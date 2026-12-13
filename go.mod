@@ -1,3 +1,3 @@
-module odo
+module github.com/ekiuts/odo
 
-go 1.25
+go 1.27
